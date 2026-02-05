@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../img/icon.png">
+    <link rel="stylesheet" href="../css/all.css">
+    <link rel="stylesheet" href="../css/flights.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <title>SkyTravel - Flights</title>
+</head>
+
+<body>
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <div class="logo">
+          <h1>SkyTravel</h1>
+        </div>
+        <ul class="nav-links">
+          <li><a href="../home.html">Home</a></li>
+          <li><a href="flights.html" class="active">Flights</a></li>
+          <li><a href="booking.html">My Bookings</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="auth-buttons">
+          <button class="btn login-btn">Login</button>
+          <button class="btn signup-btn">Sign Up</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+    <!-- Main Content -->
+    <main class="flights-container">
+        <div class="container">
+            <div class="page-header">
+                <h2>Available Flights</h2>
+                <div class="search-summary">
+                    <p>Cairo (CAI) → Dubai (DXB) • 15 Oct 2023 • 1 Adult</p>
+                    <button class="btn modify-search">Modify Search</button>
+                </div>
+            </div>
+
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="sort">Sort by:</label>
+                    <select id="sort">
+                        <option value="price">Price (Low to High)</option>
+                        <option value="duration">Duration</option>
+                        <option value="departure">Departure Time</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="stops">Stops:</label>
+                    <select id="stops">
+                        <option value="all">All</option>
+                        <option value="direct">Direct Only</option>
+                        <option value="1-stop">Max 1 Stop</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="flight-list">
+                <!-- Flight Card 1 -->
+                <div class="flight-card featured">
+                    <div class="flight-airline">
+                        <img src="../img/emi.jpg" alt="Emirates" class="airline-logo">
+                        <span class="airline-name">Emirates</span>
+                    </div>
+                    <div class="flight-details">
+                        <div class="flight-route-time">
+                            <div class="departure">
+                                <span class="time">10:00</span>
+                                <span class="city">CAI</span>
+                            </div>
+                            <div class="flight-duration">
+                                <div class="duration-bar">
+                                    <div class="line"></div>
+                                    <div class="plane-icon">✈</div>
+                                </div>
+                                <span class="duration-text">4h 30m • Direct</span>
+                            </div>
+                            <div class="arrival">
+                                <span class="time">14:30</span>
+                                <span class="city">DXB</span>
+                            </div>
+                        </div>
+                        <div class="flight-extras">
+                            <span class="flight-type">Economy</span>
+                            <span class="baggage">20kg</span>
+                            <span class="refundable">Free Cancellation</span>
+                        </div>
+                    </div>
+                    <div class="flight-price-action">
+                        <div class="price-container">
+                            <span class="price">$299</span>
+                            <span class="price-desc">per person</span>
+                        </div>
+                        <button class="btn book-btn">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Flight Card 2 -->
+                <div class="flight-card">
+                    <div class="flight-airline">
+                        <img src="../img/egy.jpg" alt="EgyptAir" class="airline-logo">
+                        <span class="airline-name">EgyptAir</span>
+                    </div>
+                    <div class="flight-details">
+                        <div class="flight-route-time">
+                            <div class="departure">
+                                <span class="time">13:00</span>
+                                <span class="city">CAI</span>
+                            </div>
+                            <div class="flight-duration">
+                                <div class="duration-bar">
+                                    <div class="line"></div>
+                                    <div class="plane-icon">✈</div>
+                                </div>
+                                <span class="duration-text">5h 15m • Direct</span>
+                            </div>
+                            <div class="arrival">
+                                <span class="time">18:15</span>
+                                <span class="city">DXB</span>
+                            </div>
+                        </div>
+                        <div class="flight-extras">
+                            <span class="flight-type">Economy</span>
+                            <span class="baggage">23kg</span>
+                            <span class="refundable">Free Cancellation</span>
+                        </div>
+                    </div>
+                    <div class="flight-price-action">
+                        <div class="price-container">
+                            <span class="price">$319</span>
+                            <span class="price-desc">per person</span>
+                        </div>
+                        <button class="btn book-btn">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Flight Card 3 -->
+                <div class="flight-card">
+                    <div class="flight-airline">
+                        <img src="../img/dub.jpeg" alt="FlyDubai" class="airline-logo">
+                        <span class="airline-name">FlyDubai</span>
+                    </div>
+                    <div class="flight-details">
+                        <div class="flight-route-time">
+                            <div class="departure">
+                                <span class="time">08:00</span>
+                                <span class="city">CAI</span>
+                            </div>
+                            <div class="flight-duration">
+                                <div class="duration-bar">
+                                    <div class="line"></div>
+                                    <div class="plane-icon">✈</div>
+                                </div>
+                                <span class="duration-text">6h 30m • 1 Stop</span>
+                            </div>
+                            <div class="arrival">
+                                <span class="time">14:30</span>
+                                <span class="city">DXB</span>
+                            </div>
+                        </div>
+                        <div class="flight-extras">
+                            <span class="flight-type">Economy</span>
+                            <span class="baggage">20kg</span>
+                            <span class="non-refundable">Non-refundable</span>
+                        </div>
+                    </div>
+                    <div class="flight-price-action">
+                        <div class="price-container">
+                            <span class="price">$279</span>
+                            <span class="price-desc">per person</span>
+                        </div>
+                        <button class="btn book-btn">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="copyright">
+            <p>&copy; 2023 SkyTravel. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

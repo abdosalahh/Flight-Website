@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../img/icon.png">
+    <link rel="stylesheet" href="../css/all.css">
+    <link rel="stylesheet" href="../css/booking.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>SkyTravel - Booking</title>
+</head>
+
+<body>
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <div class="logo">
+          <h1>SkyTravel</h1>
+        </div>
+        <ul class="nav-links">
+          <li><a href="../home.html">Home</a></li>
+          <li><a href="flights.html">Flights</a></li>
+          <li><a href="booking.html" class="active">My Bookings</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="auth-buttons">
+          <button class="btn login-btn">Login</button>
+          <button class="btn signup-btn">Sign Up</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+    <!-- Main Content -->
+    <main class="booking-container">
+        <div class="container">
+            <div class="booking-steps">
+                <div class="step active">
+                    <div class="step-number">1</div>
+                    <div class="step-info">
+                        <div class="step-title">Flight Details</div>
+                        <div class="step-subtitle">Select your flight</div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-info">
+                        <div class="step-title">Passenger Info</div>
+                        <div class="step-subtitle">Enter details</div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-info">
+                        <div class="step-title">Payment</div>
+                        <div class="step-subtitle">Secure checkout</div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-info">
+                        <div class="step-title">Confirmation</div>
+                        <div class="step-subtitle">Get your ticket</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="booking-content">
+                <div class="flight-summary">
+                    <div class="section-header">
+                        <h2><i class="fas fa-plane"></i> Your Flight</h2>
+                    </div>
+                    <div class="flight-card">
+                        <div class="flight-header">
+                            <img src="../img/emi.jpg" alt="Emirates" class="airline-logo">
+                            <div class="flight-info">
+                                <h3>Emirates</h3>
+                                <span class="flight-class">Economy Class</span>
+                            </div>
+                        </div>
+                        <div class="flight-details">
+                            <div class="departure">
+                                <div class="time">10:00</div>
+                                <div class="date">15 Oct 2023</div>
+                                <div class="airport">Cairo International (CAI)</div>
+                            </div>
+                            <div class="duration">
+                                <div class="duration-bar">
+                                    <div class="line"></div>
+                                    <div class="plane-icon"><i class="fas fa-plane"></i></div>
+                                </div>
+                                <div class="duration-text">4h 30m • Direct</div>
+                            </div>
+                            <div class="arrival">
+                                <div class="time">14:30</div>
+                                <div class="date">15 Oct 2023</div>
+                                <div class="airport">Dubai International (DXB)</div>
+                            </div>
+                        </div>
+                        <div class="flight-price">
+                            <div class="price-details">
+                                <div class="price-label">Total Price</div>
+                                <div class="price-amount">$299</div>
+                            </div>
+                            <div class="price-includes">Includes taxes & fees</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="passenger-form">
+                    <div class="section-header">
+                        <h2><i class="fas fa-user"></i> Passenger Information</h2>
+                    </div>
+                    <form class="booking-form">
+                        <div class="form-group">
+                            <label for="fullname">Full Name <span class="required">*</span></label>
+                            <input type="text" id="fullname" placeholder="As shown in passport" required>
+                            <div class="input-icon"><i class="fas fa-user"></i></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email <span class="required">*</span></label>
+                                <input type="email" id="email" placeholder="Your email address" required>
+                                <div class="input-icon"><i class="fas fa-envelope"></i></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="phone" placeholder="+20" required>
+                                <div class="input-icon"><i class="fas fa-phone"></i></div>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn back-btn">
+                                <i class="fas fa-arrow-left"></i> Back
+                            </button>
+                            <button type="submit" class="btn continue-btn">
+                                Continue to Payment <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="copyright">
+            <p>&copy; 2023 SkyTravel. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
